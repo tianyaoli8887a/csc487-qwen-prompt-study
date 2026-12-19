@@ -1,0 +1,253 @@
+{
+  "test": {
+    "matched": {
+      "n": 200,
+      "before": 163,
+      "after": 178,
+      "both_right": 157,
+      "gain": 21,
+      "loss": 6,
+      "both_wrong": 16,
+      "change_pp": 7.5
+    },
+    "retrieved": {
+      "n": 200,
+      "before": 163,
+      "after": 162,
+      "both_right": 147,
+      "gain": 15,
+      "loss": 16,
+      "both_wrong": 22,
+      "change_pp": -0.5
+    },
+    "shuffled": {
+      "n": 200,
+      "before": 163,
+      "after": 154,
+      "both_right": 144,
+      "gain": 10,
+      "loss": 19,
+      "both_wrong": 27,
+      "change_pp": -4.5
+    },
+    "distinct_facts": 188,
+    "changed_letters": 29,
+    "ties": 47,
+    "single_use": {
+      "n": 177,
+      "before": 149,
+      "after": 159,
+      "both_right": 143,
+      "gain": 16,
+      "loss": 6,
+      "both_wrong": 12,
+      "change_pp": 5.6497
+    },
+    "exact": {
+      "retrieved": {
+        "n": 67,
+        "before": 57,
+        "after": 59,
+        "both_right": 54,
+        "gain": 5,
+        "loss": 3,
+        "both_wrong": 5,
+        "change_pp": 2.9851
+      },
+      "matched": {
+        "n": 67,
+        "before": 57,
+        "after": 59,
+        "both_right": 54,
+        "gain": 5,
+        "loss": 3,
+        "both_wrong": 5,
+        "change_pp": 2.9851
+      }
+    },
+    "other": {
+      "retrieved": {
+        "n": 133,
+        "before": 106,
+        "after": 103,
+        "both_right": 93,
+        "gain": 10,
+        "loss": 13,
+        "both_wrong": 17,
+        "change_pp": -2.2556
+      },
+      "matched": {
+        "n": 133,
+        "before": 106,
+        "after": 119,
+        "both_right": 103,
+        "gain": 16,
+        "loss": 3,
+        "both_wrong": 11,
+        "change_pp": 9.7744
+      }
+    },
+    "retrieved_to_matched": {
+      "n": 200,
+      "before": 162,
+      "after": 178,
+      "both_right": 159,
+      "gain": 19,
+      "loss": 3,
+      "both_wrong": 19,
+      "change_pp": 8.0
+    },
+    "single_exact_p": 0.052478790283203125,
+    "matched_exact_p": 0.005924612283706665
+  },
+  "dev": {
+    "matched": {
+      "n": 10,
+      "before": 8,
+      "after": 6,
+      "both_right": 6,
+      "gain": 0,
+      "loss": 2,
+      "both_wrong": 2,
+      "change_pp": -20.0
+    },
+    "retrieved": {
+      "n": 10,
+      "before": 8,
+      "after": 6,
+      "both_right": 6,
+      "gain": 0,
+      "loss": 2,
+      "both_wrong": 2,
+      "change_pp": -20.0
+    },
+    "shuffled": {
+      "n": 10,
+      "before": 8,
+      "after": 7,
+      "both_right": 7,
+      "gain": 0,
+      "loss": 1,
+      "both_wrong": 2,
+      "change_pp": -10.0
+    },
+    "distinct_facts": 10,
+    "changed_letters": 2,
+    "ties": 3,
+    "single_use": {
+      "n": 10,
+      "before": 8,
+      "after": 6,
+      "both_right": 6,
+      "gain": 0,
+      "loss": 2,
+      "both_wrong": 2,
+      "change_pp": -20.0
+    },
+    "exact": {
+      "retrieved": {
+        "n": 4,
+        "before": 3,
+        "after": 2,
+        "both_right": 2,
+        "gain": 0,
+        "loss": 1,
+        "both_wrong": 1,
+        "change_pp": -25.0
+      },
+      "matched": {
+        "n": 4,
+        "before": 3,
+        "after": 2,
+        "both_right": 2,
+        "gain": 0,
+        "loss": 1,
+        "both_wrong": 1,
+        "change_pp": -25.0
+      }
+    },
+    "other": {
+      "retrieved": {
+        "n": 6,
+        "before": 5,
+        "after": 4,
+        "both_right": 4,
+        "gain": 0,
+        "loss": 1,
+        "both_wrong": 1,
+        "change_pp": -16.6667
+      },
+      "matched": {
+        "n": 6,
+        "before": 5,
+        "after": 4,
+        "both_right": 4,
+        "gain": 0,
+        "loss": 1,
+        "both_wrong": 1,
+        "change_pp": -16.6667
+      }
+    },
+    "retrieved_to_matched": {
+      "n": 10,
+      "before": 6,
+      "after": 6,
+      "both_right": 6,
+      "gain": 0,
+      "loss": 0,
+      "both_wrong": 4,
+      "change_pp": 0.0
+    }
+  },
+  "original": {
+    "bare_response": "1 + 1 = 2",
+    "literal_identity": [
+      false,
+      true,
+      true
+    ],
+    "two_questions": true,
+    "derivation_mentions": [
+      "distributive property",
+      "multiplication is commutative"
+    ]
+  },
+  "extension": {
+    "all": {
+      "n": 24,
+      "before": 12,
+      "after": 13,
+      "both_right": 12,
+      "gain": 1,
+      "loss": 0,
+      "both_wrong": 11,
+      "change_pp": 4.1667
+    },
+    "sum": {
+      "n": 12,
+      "before": 6,
+      "after": 6,
+      "both_right": 6,
+      "gain": 0,
+      "loss": 0,
+      "both_wrong": 6,
+      "change_pp": 0.0
+    },
+    "difference": {
+      "n": 12,
+      "before": 6,
+      "after": 7,
+      "both_right": 6,
+      "gain": 1,
+      "loss": 0,
+      "both_wrong": 5,
+      "change_pp": 8.3333
+    },
+    "text_changes": 10,
+    "middle_changes": 8,
+    "changed_still_wrong": 7,
+    "wrong_outer": 0,
+    "wrong_sign": 0,
+    "wrong_magnitude": 23
+  }
+}

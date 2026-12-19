@@ -1,0 +1,11 @@
+id,key,none,matched,retrieved,shuffled,single_use,exact_retrieval,tied
+9-22,A,A,C,C,A,True,True,False
+611,D,D,D,D,D,True,True,True
+1686,A,A,A,A,A,True,False,False
+9-847,B,B,B,B,B,True,False,False
+9-432,B,B,B,B,B,True,False,True
+9-250,D,C,C,C,C,True,False,False
+8-64,C,D,D,D,B,True,True,False
+7-393,C,C,B,B,C,True,False,False
+9-704,A,A,A,A,D,True,True,False
+7-1139,C,C,C,C,C,True,False,True
