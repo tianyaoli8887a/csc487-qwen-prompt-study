@@ -1,0 +1,11 @@
+id,key,none,matched,shuffled,retrieved,shuffled_id,retrieved_fact
+9-22,A,A,C,A,C,611,if a leaf falls off of a tree then that leaf is dead
+611,D,D,D,D,D,1686,gravity causes substances to be pulled down on a planet
+1686,A,A,A,A,A,9-847,large trees block sunlight from reaching the ground
+9-847,B,B,B,B,B,9-432,"when a gas in an open container evaporates, that gas spreads out into the air"
+9-432,B,B,B,B,B,9-250,coral lives in the ocean
+9-250,D,C,C,C,C,8-64,a body of water is a source of water
+8-64,C,D,D,B,D,7-393,the cocoons being created occurs during the the pupa stage in a life cycle
+7-393,C,C,B,C,B,9-704,a flower 's purpose is to produce seeds
+9-704,A,A,A,D,A,7-1139,a flashlight emits light
+7-1139,C,C,C,C,C,9-22,landfills have a negative impact on the environment
