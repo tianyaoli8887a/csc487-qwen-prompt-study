@@ -1,0 +1,11 @@
+2026-12-18, pre-generation plan for the extension only
+Use all twelve ordered coefficient pairs in run.py, both signs, both prefixes.
+Each pair contributes two different items. The sole change within an item is
+the leading line "1 + 1" plus a newline. Keep each chat independent.
+Primary outcome: a fully expanded, correct polynomial with coefficients
+m^2, sign*2*m*n, n^2 in the a^2, ab, b^2 basis, in any term order.
+Accept equivalent typesetting and extra prose if the final answer is unambiguous.
+Missing, ambiguous or unfinished answers count as incorrect. Review all 48
+outputs and retain them, including errors. Report paired counts overall and
+by sign, and describe error patterns. These fixed prompts do not constitute
+a random sample of algebra problems. Do not stop based on results.
